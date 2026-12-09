@@ -1,0 +1,157 @@
+{
+  "parts": {
+    "head": [
+      {
+        "id": "head-01",
+        "name": "Купольная голова",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-02",
+        "name": "Красная сенсорная голова",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-03",
+        "name": "Треугольный модуль",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-04",
+        "name": "Высокий сенсор",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-05",
+        "name": "Красный модуль",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-06",
+        "name": "Оранжевый навигатор",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-07",
+        "name": "Синий сенсор",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-08",
+        "name": "Круглый модуль",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-09",
+        "name": "Белый радар",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "head-10",
+        "name": "Треугольный радар",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      }
+    ],
+    "body": [
+      {
+        "id": "body-01",
+        "name": "Оранжевый корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "body-02",
+        "name": "Голубой корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "body-03",
+        "name": "Светлый корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "body-04",
+        "name": "Зелёный корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "body-05",
+        "name": "Красный корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "body-06",
+        "name": "Тёмный корпус",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      }
+    ],
+    "legs": [
+      {
+        "id": "legs-01",
+        "name": "Белые опоры",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "legs-02",
+        "name": "Светлые шарнирные ноги",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "legs-03",
+        "name": "Жёлтые механические ноги",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "legs-04",
+        "name": "Красные опоры",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      },
+      {
+        "id": "legs-05",
+        "name": "Зелёные опоры",
+        "color": "#aaa",
+        "accent": "#ddd",
+        "style": 0
+      }
+    ]
+  }
+}

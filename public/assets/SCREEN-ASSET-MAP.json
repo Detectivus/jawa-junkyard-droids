@@ -1,0 +1,191 @@
+{
+  "reference_canvas": {
+    "main_menu": [
+      1888,
+      1180
+    ],
+    "game_screens": [
+      1888,
+      1153
+    ]
+  },
+  "screens": [
+    {
+      "id": "main-menu",
+      "name": "Главное меню",
+      "reference": "references/ГлСтр.png",
+      "frame": [
+        1888,
+        1180
+      ],
+      "layers_bottom_to_top": [
+        "backgrounds/menu-background.png",
+        "ui/buttons/menu-base.png",
+        "ui/buttons/menu-spring.png",
+        "ui/buttons/menu-sign.png",
+        "text:Начать игру",
+        "text:Общий счёт",
+        "text:Максимум очков",
+        "ui/audio/sound-on.png|ui/audio/sound-off.png"
+      ],
+      "anchors": {
+        "background": "cover; сохранить пропорции, обрезать края",
+        "start_button": "центр экрана, немного выше геометрического центра",
+        "score_block": "нижний левый угол",
+        "audio_toggle": "верхний правый угол"
+      },
+      "interactions": [
+        "Кнопка начала игры запускает новую сессию",
+        "Переключатель звука доступен в меню"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Основной игровой экран",
+      "reference": "references/Окно сборки.png",
+      "frame": [
+        1888,
+        1153
+      ],
+      "layers_bottom_to_top": [
+        "backgrounds/game-background.png",
+        "ui/panels/parts-selection-rack.png",
+        "characters/npc/npc-wait.png",
+        "parts/legs/legs-{01..05}.png",
+        "parts/bodies/body-{01..06}.png",
+        "parts/heads/head-{01..10}.png",
+        "ui/icons/score-droid.png",
+        "ui/timer/time-bar.png",
+        "ui/audio/sound-on.png|ui/audio/sound-off.png",
+        "ui/buttons/metal-button.png",
+        "ui/buttons/assemble-button.png",
+        "text:HUD и таймер"
+      ],
+      "anchors": {
+        "score": "верхний левый угол",
+        "audio": "верхняя зона ближе к центру/правой части",
+        "timer": "верхний правый угол",
+        "npc": "левая нижняя область",
+        "assembled_droid": "центральная область; три слоя с общей вертикальной осью",
+        "parts_rack": "правая сторона",
+        "exit": "нижний левый угол",
+        "assemble": "нижний правый угол"
+      },
+      "interactions": [
+        "Стрелки переключают текущую деталь соответствующей категории",
+        "Собрать запускает проверку",
+        "Выход открывает подтверждение выхода"
+      ]
+    },
+    {
+      "id": "target-preview",
+      "name": "Демонстрация целевого дроида",
+      "reference": "references/Окно сборки Пример.png",
+      "frame": [
+        1888,
+        1153
+      ],
+      "layers_bottom_to_top": [
+        "backgrounds/game-background.png",
+        "ui/panels/target-blueprint-board.png",
+        "ui/panels/parts-selection-rack.png",
+        "ui/icons/score-droid.png",
+        "ui/timer/time-bar.png",
+        "ui/audio/sound-on.png|ui/audio/sound-off.png",
+        "ui/buttons/metal-button.png",
+        "ui/buttons/assemble-button.png"
+      ],
+      "anchors": {
+        "blueprint": "левая центральная зона",
+        "parts_rack": "правая сторона",
+        "timer": "верхний правый угол"
+      },
+      "interactions": [
+        "Показ целевой комбинации длится 3 секунды по алгоритму",
+        "После показа включается 60-секундная сборка"
+      ]
+    },
+    {
+      "id": "rules",
+      "name": "Обучающее состояние / правила",
+      "reference": "references/Окно сборки Правила.png",
+      "frame": [
+        1888,
+        1153
+      ],
+      "layers_bottom_to_top": [
+        "backgrounds/game-background.png",
+        "characters/npc/npc-wait.png",
+        "ui/panels/dialog-bubble.png",
+        "ui/panels/parts-selection-rack.png",
+        "ui/icons/score-droid.png",
+        "ui/timer/time-bar.png",
+        "ui/audio/sound-on.png|ui/audio/sound-off.png",
+        "ui/buttons/metal-button.png",
+        "ui/buttons/assemble-button.png",
+        "text:инструкция"
+      ],
+      "anchors": {
+        "npc": "нижняя левая область",
+        "dialog": "над NPC, хвост направлен к персонажу",
+        "category_slots": "правая сторона"
+      },
+      "interactions": [
+        "Текст облака должен быть отдельным текстовым слоем",
+        "Пиктограммы категорий в слотах не заменять изображениями реальных частей"
+      ]
+    },
+    {
+      "id": "success",
+      "name": "Успешная сборка",
+      "reference": "references/Продолжить.png",
+      "frame": [
+        1888,
+        1153
+      ],
+      "layers_bottom_to_top": [
+        "основной игровой экран как задний план",
+        "затемнение",
+        "success-modal-content (отдельные динамические слои)"
+      ],
+      "anchors": {
+        "modal": "центр экрана",
+        "title": "верхняя часть окна",
+        "reward": "под заголовком",
+        "continue": "нижняя левая секция",
+        "exit": "нижняя правая секция"
+      },
+      "interactions": [
+        "Показать reward = 500 + 15 * timeLeft",
+        "Продолжить начинает следующее задание без сброса sessionScore",
+        "Выход завершает сессию"
+      ]
+    },
+    {
+      "id": "exit-confirmation",
+      "name": "Подтверждение выхода",
+      "reference": "references/Окно выхода.png",
+      "frame": [
+        1888,
+        1153
+      ],
+      "layers_bottom_to_top": [
+        "основной игровой экран как задний план",
+        "затемнение",
+        "exit-modal-content (отдельные динамические слои)"
+      ],
+      "anchors": {
+        "modal": "центр экрана",
+        "title": "верхняя часть окна",
+        "session-score": "под заголовком",
+        "yes": "нижняя левая секция",
+        "no": "нижняя правая секция"
+      },
+      "interactions": [
+        "При открытии таймер приостанавливается",
+        "Да завершает сессию и сохраняет результат",
+        "Нет закрывает окно и возобновляет таймер"
+      ]
+    }
+  ]
+}

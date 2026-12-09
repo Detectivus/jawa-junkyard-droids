@@ -1,0 +1,1896 @@
+{
+  "source_archive": "Ассеты.zip",
+  "asset_count": 50,
+  "source_png_count": 97,
+  "unique_source_images": 52,
+  "assets": [
+    {
+      "file": "/backgrounds/menu-background.png",
+      "source": "Ассеты/Фоны/ФонФин 1.png",
+      "width": 2752,
+      "height": 1536,
+      "alpha_bbox": [
+        0,
+        0,
+        2752,
+        1536
+      ],
+      "sha256": "f5543037f114ecbdc996b69b2fc484f9d9807eda708781293c758a136f2e3247",
+      "runtime": true
+    },
+    {
+      "file": "/backgrounds/game-background.png",
+      "source": "Ассеты/Фоны/ФонКрафт 1.png",
+      "width": 3168,
+      "height": 1344,
+      "alpha_bbox": [
+        0,
+        0,
+        3168,
+        1344
+      ],
+      "sha256": "19d3a2b6c4f4e5d44e21ad52deab8f52045c6f42f16890de20851a4341a92453",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-01.png",
+      "source": "Ассеты/Головы/Голова1 1.png",
+      "width": 288,
+      "height": 184,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        184
+      ],
+      "sha256": "866e66edd6199ae8ded63f0bab73709d6f0a532c194a711106f6123fed2a7b32",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-02.png",
+      "source": "Ассеты/Головы/Head2 1.png",
+      "width": 288,
+      "height": 184,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        184
+      ],
+      "sha256": "ff9cc428c7d873392450c534c485ae3dafd4f04869ba0274b2bec81edd7e065c",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-03.png",
+      "source": "Ассеты/Головы/Head3 1.png",
+      "width": 288,
+      "height": 184,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        184
+      ],
+      "sha256": "67302a09d5b045f4df6f657f0d9ba1c1f2f1bc1af1b8e4e76448ed2493f7a41d",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-04.png",
+      "source": "Ассеты/Головы/Head4 1.png",
+      "width": 288,
+      "height": 239,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        239
+      ],
+      "sha256": "67a8cb0225ee1452d9718755c4fb4aa57c9bdf7fd6def0db33003ddff16875cb",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-05.png",
+      "source": "Ассеты/Головы/Head5 1.png",
+      "width": 288,
+      "height": 237,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        237
+      ],
+      "sha256": "fbb71601f38674cd6497cb3f668dac93950f86caecd1d226523f0a9278eb762d",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-06.png",
+      "source": "Ассеты/Головы/Head6 1.png",
+      "width": 288,
+      "height": 239,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        239
+      ],
+      "sha256": "170d16f3d83c6e2dce5fa19b82606ae5c667e4bd190ef7938cb2b2ce7f6c4527",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-07.png",
+      "source": "Ассеты/Головы/Head7 1.png",
+      "width": 288,
+      "height": 239,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        239
+      ],
+      "sha256": "75aac49e3f0f05b09dbc2b2dcb8dd5f21573131a120d6af14e63c77ee07e21f3",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-08.png",
+      "source": "Ассеты/Головы/Head8 1.png",
+      "width": 288,
+      "height": 184,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        184
+      ],
+      "sha256": "0d7a88b5ba984d5ef0e4cd96518554c122e72bfbddf513679c14a6b186ec71df",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-09.png",
+      "source": "Ассеты/Головы/Head9 1.png",
+      "width": 288,
+      "height": 228,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        228
+      ],
+      "sha256": "1fa52646084d75b2c69d2647f1f9a61b658aeb6890e2ec44db513d50f1ad8c8b",
+      "runtime": true
+    },
+    {
+      "file": "/parts/heads/head-10.png",
+      "source": "Ассеты/Головы/Head10 1.png",
+      "width": 288,
+      "height": 228,
+      "alpha_bbox": [
+        0,
+        0,
+        287,
+        228
+      ],
+      "sha256": "df868244a441431fc782bfd0e1c1e0482968e5b3c7d4379d996e81f15f712c39",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-01.png",
+      "source": "Ассеты/Тела/Body1 1.png",
+      "width": 319,
+      "height": 319,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        319
+      ],
+      "sha256": "6909bb5d27b1a3d5223eec5f1235420a2f7515d3bba75307029e584c414ce5a3",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-02.png",
+      "source": "Ассеты/Тела/Туловище1 1.png",
+      "width": 319,
+      "height": 331,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        331
+      ],
+      "sha256": "3b0671fab645390c35d0c0ecac5e37eac2f90d8547d311c8f766983921cf6a83",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-03.png",
+      "source": "Ассеты/Тела/Body3 1.png",
+      "width": 319,
+      "height": 305,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        305
+      ],
+      "sha256": "c706e2e17d177557038dff07acc3b04da843a24a91c74320129f602f85f5a854",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-04.png",
+      "source": "Ассеты/Тела/Body4 1.png",
+      "width": 319,
+      "height": 291,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        291
+      ],
+      "sha256": "43665f0a393c289d30b8c8997a481cb93317206a2a622337a21d2fd3d8f0e0a2",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-05.png",
+      "source": "Ассеты/Тела/Body5 1.png",
+      "width": 319,
+      "height": 294,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        294
+      ],
+      "sha256": "6673ba52b5b337bad1f4197a6c99a2b42ccec85262ae2c638e793c3994aa4269",
+      "runtime": true
+    },
+    {
+      "file": "/parts/bodies/body-06.png",
+      "source": "Ассеты/Тела/Body6 1.png",
+      "width": 319,
+      "height": 319,
+      "alpha_bbox": [
+        0,
+        0,
+        319,
+        319
+      ],
+      "sha256": "f2e6332130b8e81fd82290f612bac441fa23a83272dae184172b28027ba3b71e",
+      "runtime": true
+    },
+    {
+      "file": "/parts/legs/legs-01.png",
+      "source": "Ассеты/Ноги/Foots1 1.png",
+      "width": 509,
+      "height": 495,
+      "alpha_bbox": [
+        0,
+        0,
+        508,
+        495
+      ],
+      "sha256": "25a2cc824a4973d61e2e22f6134fcb77672d9cab0a9c0059e2dd220fea9301f0",
+      "runtime": true
+    },
+    {
+      "file": "/parts/legs/legs-02.png",
+      "source": "Ассеты/Ноги/Ноги1 1.png",
+      "width": 509,
+      "height": 463,
+      "alpha_bbox": [
+        0,
+        0,
+        508,
+        462
+      ],
+      "sha256": "6f4ddc0efcb726f181173379dd0760ea4faaf71836d94691523155ee0658f61e",
+      "runtime": true
+    },
+    {
+      "file": "/parts/legs/legs-03.png",
+      "source": "Ассеты/Ноги/Foots3 1.png",
+      "width": 509,
+      "height": 509,
+      "alpha_bbox": [
+        1,
+        1,
+        507,
+        508
+      ],
+      "sha256": "2b6b0d42c6afb8810d764a53d48421960e48bf1c4fdd60ed26515b236912a986",
+      "runtime": true
+    },
+    {
+      "file": "/parts/legs/legs-04.png",
+      "source": "Ассеты/Ноги/Foots4 1.png",
+      "width": 509,
+      "height": 503,
+      "alpha_bbox": [
+        0,
+        0,
+        508,
+        502
+      ],
+      "sha256": "6f40657a05e6177eb65d3c160eb81103bf10e66217359d0fc0580c0cbdfd734c",
+      "runtime": true
+    },
+    {
+      "file": "/parts/legs/legs-05.png",
+      "source": "Ассеты/Ноги/Foots5 1.png",
+      "width": 509,
+      "height": 498,
+      "alpha_bbox": [
+        0,
+        0,
+        508,
+        498
+      ],
+      "sha256": "ff796a8ec662e372ec34a0b30ae73c47a3d0ebf8e7f13989764cafd0a76692a9",
+      "runtime": true
+    },
+    {
+      "file": "/characters/npc/npc-wait.png",
+      "source": "Ассеты/Джавы/Ждёт 1.png",
+      "width": 248,
+      "height": 434,
+      "alpha_bbox": [
+        4,
+        15,
+        243,
+        416
+      ],
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "runtime": true
+    },
+    {
+      "file": "/characters/npc/npc-success.png",
+      "source": "Ассеты/Джавы/Палец вверх 1.png",
+      "width": 360,
+      "height": 471,
+      "alpha_bbox": [
+        66,
+        52,
+        305,
+        453
+      ],
+      "sha256": "4a639dd723998e45d05268da5c93145bdf66e615aa33911cdf89c0a4cbaa0161",
+      "runtime": true
+    },
+    {
+      "file": "/characters/npc/npc-reject.png",
+      "source": "Ассеты/Джавы/Палец вниз 1.png",
+      "width": 325,
+      "height": 447,
+      "alpha_bbox": [
+        26,
+        15,
+        272,
+        429
+      ],
+      "sha256": "577b78418bb6051994b7cfb585a6873c8f9b92035fe98d39296b9e9b1b72f017",
+      "runtime": true
+    },
+    {
+      "file": "/characters/npc/npc-timeout.png",
+      "source": "Ассеты/Джавы/Бьётся башкой 1.png",
+      "width": 380,
+      "height": 484,
+      "alpha_bbox": [
+        57,
+        47,
+        307,
+        466
+      ],
+      "sha256": "613c2c4ea8dd516145952309cb6f625f7354d59f6b8c06c4ac164ed14cfb5206",
+      "runtime": true
+    },
+    {
+      "file": "/ui/buttons/menu-sign.png",
+      "source": "Ассеты/Страницы/Кнопка 1.png",
+      "width": 568,
+      "height": 146,
+      "alpha_bbox": [
+        0,
+        0,
+        568,
+        146
+      ],
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "runtime": true
+    },
+    {
+      "file": "/ui/buttons/menu-spring.png",
+      "source": "Ассеты/Страницы/Пружина 1.png",
+      "width": 155,
+      "height": 186,
+      "alpha_bbox": [
+        27,
+        11,
+        126,
+        176
+      ],
+      "sha256": "c5992e37f419c6e3c2df7de21947916dc624f4a5834896ca423684a867a4b629",
+      "runtime": true
+    },
+    {
+      "file": "/ui/buttons/menu-base.png",
+      "source": "Ассеты/Страницы/Основание 1.png",
+      "width": 292,
+      "height": 450,
+      "alpha_bbox": [
+        9,
+        5,
+        248,
+        421
+      ],
+      "sha256": "e16cbf34bdda5970133e88da74c2d3e51345de5f89c634bdcee84bb1039365f8",
+      "runtime": true
+    },
+    {
+      "file": "/ui/buttons/assemble-button.png",
+      "source": "Ассеты/Страницы/Создать 1.png",
+      "width": 582,
+      "height": 258,
+      "alpha_bbox": [
+        108,
+        89,
+        582,
+        250
+      ],
+      "sha256": "4312316c1165f1cdcafebbd28ff17f0085ae325309d7d7c04ba80cc88b02b240",
+      "runtime": true
+    },
+    {
+      "file": "/ui/buttons/metal-button.png",
+      "source": "Ассеты/Страницы/Кнопка 1.png",
+      "width": 568,
+      "height": 146,
+      "alpha_bbox": [
+        0,
+        0,
+        568,
+        146
+      ],
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "runtime": true
+    },
+    {
+      "file": "/ui/panels/parts-selection-rack.png",
+      "source": "Ассеты/Страницы/Доска 1.png",
+      "width": 564,
+      "height": 1135,
+      "alpha_bbox": [
+        41,
+        23,
+        564,
+        1135
+      ],
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "runtime": true
+    },
+    {
+      "file": "/ui/panels/target-blueprint-board.png",
+      "source": "Ассеты/Страницы/Планшет 1.png",
+      "width": 667,
+      "height": 845,
+      "alpha_bbox": [
+        0,
+        77,
+        667,
+        805
+      ],
+      "sha256": "5eaa2693a6243da46ea805a2fe0a2623b1e6838500ce4f066ac58080f20bbd77",
+      "runtime": true
+    },
+    {
+      "file": "/ui/panels/dialog-bubble.png",
+      "source": "Ассеты/Страницы/ДиалогОкно 1.png",
+      "width": 610,
+      "height": 513,
+      "alpha_bbox": [
+        0,
+        0,
+        610,
+        513
+      ],
+      "sha256": "02b6a1135955271c20a8a58ab5096e3868d1a6742fa28457b200b623d5805563",
+      "runtime": true
+    },
+    {
+      "file": "/ui/arrows/head-selector-arrows.png",
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1.png",
+      "width": 346,
+      "height": 161,
+      "alpha_bbox": [
+        0,
+        0,
+        346,
+        161
+      ],
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "runtime": true
+    },
+    {
+      "file": "/ui/arrows/body-selector-arrows.png",
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1.png",
+      "width": 351,
+      "height": 163,
+      "alpha_bbox": [
+        0,
+        0,
+        351,
+        163
+      ],
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "runtime": true
+    },
+    {
+      "file": "/ui/arrows/legs-selector-arrows.png",
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1.png",
+      "width": 344,
+      "height": 160,
+      "alpha_bbox": [
+        0,
+        0,
+        344,
+        160
+      ],
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "runtime": true
+    },
+    {
+      "file": "/ui/arrows/arrow-left.png",
+      "source": "Ассеты/Звук и стрелки/Стрелка 1.png",
+      "width": 213,
+      "height": 147,
+      "alpha_bbox": [
+        33,
+        45,
+        118,
+        124
+      ],
+      "sha256": "504bc9ab9dd2e1739b1eeef965ebff01462507b82efa4d9a4663e8064553ac2f",
+      "runtime": true
+    },
+    {
+      "file": "/ui/arrows/arrow-right.png",
+      "source": "Ассеты/Звук и стрелки/Стрелка 2.png",
+      "width": 258,
+      "height": 147,
+      "alpha_bbox": [
+        128,
+        45,
+        213,
+        125
+      ],
+      "sha256": "9bb52acb5760019bc62fdbbfbe0929c7ad1fe0565c743413d8e318abc785398b",
+      "runtime": true
+    },
+    {
+      "file": "/ui/audio/sound-on.png",
+      "source": "Ассеты/Звук и стрелки/Вкл.png",
+      "width": 93,
+      "height": 88,
+      "alpha_bbox": [
+        0,
+        0,
+        93,
+        88
+      ],
+      "sha256": "acaf104182d420eed840cbb4b029b17d883bcc3843b3d1639a0749bfa930c62e",
+      "runtime": true
+    },
+    {
+      "file": "/ui/audio/sound-off.png",
+      "source": "Ассеты/Звук и стрелки/Выкл.png",
+      "width": 93,
+      "height": 88,
+      "alpha_bbox": [
+        0,
+        5,
+        49,
+        85
+      ],
+      "sha256": "2ce8a510917be7d1445c07b5221a1c292c38d684078dbefd254332a7e7cc7dd5",
+      "runtime": true
+    },
+    {
+      "file": "/ui/timer/time-bar.png",
+      "source": "Ассеты/Страницы/Время.png",
+      "width": 329,
+      "height": 23,
+      "alpha_bbox": [
+        0,
+        0,
+        329,
+        23
+      ],
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "runtime": true
+    },
+    {
+      "file": "/ui/icons/score-droid.png",
+      "source": "Ассеты/Страницы/Счётчик ботов 1.png",
+      "width": 99,
+      "height": 120,
+      "alpha_bbox": [
+        0,
+        0,
+        99,
+        120
+      ],
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "runtime": true
+    },
+    {
+      "file": "/reference/screens/success-screen-reference.png",
+      "source": "Ассеты/Страницы/Окно успешной сборки 1.png",
+      "width": 1888,
+      "height": 1153,
+      "alpha_bbox": [
+        0,
+        0,
+        1888,
+        1153
+      ],
+      "sha256": "479786235b586177be32f1ef5f4e7c7bc19518fd5625a3e183ad8ea518e06040",
+      "runtime": false
+    },
+    {
+      "file": "/reference/screens/exit-screen-reference.png",
+      "source": "Ассеты/Страницы/Окно выхода 1.png",
+      "width": 1888,
+      "height": 1153,
+      "alpha_bbox": [
+        0,
+        0,
+        1888,
+        1153
+      ],
+      "sha256": "47cd3b97d37ea175115312e3df6fc26938ccf83c45a19e1d81f7d56bc6ebb5f9",
+      "runtime": false
+    },
+    {
+      "file": "/source-variants/head-preview-small.png",
+      "source": "Ассеты/Страницы/Голова1 1-2.png",
+      "width": 171,
+      "height": 109,
+      "alpha_bbox": [
+        0,
+        0,
+        170,
+        109
+      ],
+      "sha256": "9ca09b52c22d54f751d9b20354eb66465ef8e706906aca13c9162323566bdcef",
+      "runtime": false,
+      "note": "Альтернативный экспорт; не назначен основным экранным слотом без дополнительного подтверждения."
+    },
+    {
+      "file": "/source-variants/legs-preview-small.png",
+      "source": "Ассеты/Страницы/Ноги1 1-2.png",
+      "width": 302,
+      "height": 275,
+      "alpha_bbox": [
+        0,
+        0,
+        302,
+        275
+      ],
+      "sha256": "730aa9f9d08139b72ca53263290f25ad07b7a46b38971b12658fa8f2dba3b09a",
+      "runtime": false,
+      "note": "Альтернативный экспорт; не назначен основным экранным слотом без дополнительного подтверждения."
+    },
+    {
+      "file": "/source-variants/body-preview-small.png",
+      "source": "Ассеты/Страницы/Туловище1 1-2.png",
+      "width": 189,
+      "height": 197,
+      "alpha_bbox": [
+        0,
+        0,
+        189,
+        196
+      ],
+      "sha256": "922cb2b66df1f0ea1f5614675d290c0b938f926c62619dd5689efc893efe62ce",
+      "runtime": false,
+      "note": "Альтернативный экспорт; не назначен основным экранным слотом без дополнительного подтверждения."
+    },
+    {
+      "file": "/source-variants/sound-on-small.png",
+      "source": "Ассеты/Страницы/Звук.png",
+      "width": 87,
+      "height": 83,
+      "alpha_bbox": [
+        0,
+        0,
+        87,
+        83
+      ],
+      "sha256": "2860ba287a87861f79377c9b190650589d0f6e435e23209cb8ce5eb6acc4bcab",
+      "runtime": false,
+      "note": "Альтернативный экспорт; не назначен основным экранным слотом без дополнительного подтверждения."
+    }
+  ],
+  "source_files": [
+    {
+      "source": "Ассеты/Головы/Head10 1.png",
+      "sha256": "df868244a441431fc782bfd0e1c1e0482968e5b3c7d4379d996e81f15f712c39",
+      "width": 288,
+      "height": 228,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head10 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head2 1.png",
+      "sha256": "ff9cc428c7d873392450c534c485ae3dafd4f04869ba0274b2bec81edd7e065c",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head2 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head3 1.png",
+      "sha256": "67302a09d5b045f4df6f657f0d9ba1c1f2f1bc1af1b8e4e76448ed2493f7a41d",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head3 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head4 1.png",
+      "sha256": "67a8cb0225ee1452d9718755c4fb4aa57c9bdf7fd6def0db33003ddff16875cb",
+      "width": 288,
+      "height": 239,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head4 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head5 1.png",
+      "sha256": "fbb71601f38674cd6497cb3f668dac93950f86caecd1d226523f0a9278eb762d",
+      "width": 288,
+      "height": 237,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head5 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head6 1.png",
+      "sha256": "170d16f3d83c6e2dce5fa19b82606ae5c667e4bd190ef7938cb2b2ce7f6c4527",
+      "width": 288,
+      "height": 239,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head6 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head7 1.png",
+      "sha256": "75aac49e3f0f05b09dbc2b2dcb8dd5f21573131a120d6af14e63c77ee07e21f3",
+      "width": 288,
+      "height": 239,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head7 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head8 1.png",
+      "sha256": "0d7a88b5ba984d5ef0e4cd96518554c122e72bfbddf513679c14a6b186ec71df",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head8 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Head9 1.png",
+      "sha256": "1fa52646084d75b2c69d2647f1f9a61b658aeb6890e2ec44db513d50f1ad8c8b",
+      "width": 288,
+      "height": 228,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Head9 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Головы/Голова1 1.png",
+      "sha256": "866e66edd6199ae8ded63f0bab73709d6f0a532c194a711106f6123fed2a7b32",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Головы/Голова1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Джавы/Бьётся башкой 1.png",
+      "sha256": "613c2c4ea8dd516145952309cb6f625f7354d59f6b8c06c4ac164ed14cfb5206",
+      "width": 380,
+      "height": 484,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Джавы/Бьётся башкой 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Джавы/Ждёт 1.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Джавы/Палец вверх 1.png",
+      "sha256": "4a639dd723998e45d05268da5c93145bdf66e615aa33911cdf89c0a4cbaa0161",
+      "width": 360,
+      "height": 471,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Джавы/Палец вверх 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Джавы/Палец вниз 1.png",
+      "sha256": "577b78418bb6051994b7cfb585a6873c8f9b92035fe98d39296b9e9b1b72f017",
+      "width": 325,
+      "height": 447,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Джавы/Палец вниз 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Звук и стрелки/Вкл.png",
+      "sha256": "acaf104182d420eed840cbb4b029b17d883bcc3843b3d1639a0749bfa930c62e",
+      "width": 93,
+      "height": 88,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Звук и стрелки/Вкл.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Звук и стрелки/Выкл.png",
+      "sha256": "2ce8a510917be7d1445c07b5221a1c292c38d684078dbefd254332a7e7cc7dd5",
+      "width": 93,
+      "height": 88,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Звук и стрелки/Выкл.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Звук и стрелки/Стрелка 1.png",
+      "sha256": "504bc9ab9dd2e1739b1eeef965ebff01462507b82efa4d9a4663e8064553ac2f",
+      "width": 213,
+      "height": 147,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Звук и стрелки/Стрелка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Звук и стрелки/Стрелка 2.png",
+      "sha256": "9bb52acb5760019bc62fdbbfbe0929c7ad1fe0565c743413d8e318abc785398b",
+      "width": 258,
+      "height": 147,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Звук и стрелки/Стрелка 2.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Ноги/Foots1 1.png",
+      "sha256": "25a2cc824a4973d61e2e22f6134fcb77672d9cab0a9c0059e2dd220fea9301f0",
+      "width": 509,
+      "height": 495,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Ноги/Foots1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Ноги/Foots3 1.png",
+      "sha256": "2b6b0d42c6afb8810d764a53d48421960e48bf1c4fdd60ed26515b236912a986",
+      "width": 509,
+      "height": 509,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Ноги/Foots3 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Ноги/Foots4 1.png",
+      "sha256": "6f40657a05e6177eb65d3c160eb81103bf10e66217359d0fc0580c0cbdfd734c",
+      "width": 509,
+      "height": 503,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Ноги/Foots4 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Ноги/Foots5 1.png",
+      "sha256": "ff796a8ec662e372ec34a0b30ae73c47a3d0ebf8e7f13989764cafd0a76692a9",
+      "width": 509,
+      "height": 498,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Ноги/Foots5 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Ноги/Ноги1 1.png",
+      "sha256": "6f4ddc0efcb726f181173379dd0760ea4faaf71836d94691523155ee0658f61e",
+      "width": 509,
+      "height": 463,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Ноги/Ноги1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Время-1.png",
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "width": 329,
+      "height": 23,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Время-1.png",
+        "Ассеты/Страницы/Время-2.png",
+        "Ассеты/Страницы/Время-3.png",
+        "Ассеты/Страницы/Время-4.png",
+        "Ассеты/Страницы/Время.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Время-2.png",
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "width": 329,
+      "height": 23,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Время-1.png",
+        "Ассеты/Страницы/Время-2.png",
+        "Ассеты/Страницы/Время-3.png",
+        "Ассеты/Страницы/Время-4.png",
+        "Ассеты/Страницы/Время.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Время-3.png",
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "width": 329,
+      "height": 23,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Время-1.png",
+        "Ассеты/Страницы/Время-2.png",
+        "Ассеты/Страницы/Время-3.png",
+        "Ассеты/Страницы/Время-4.png",
+        "Ассеты/Страницы/Время.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Время-4.png",
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "width": 329,
+      "height": 23,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Время-1.png",
+        "Ассеты/Страницы/Время-2.png",
+        "Ассеты/Страницы/Время-3.png",
+        "Ассеты/Страницы/Время-4.png",
+        "Ассеты/Страницы/Время.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Время.png",
+      "sha256": "5a06ad260a5d661483b120754c3a69a6b8d8fa68fbe27e77c291a54ee922cc8e",
+      "width": 329,
+      "height": 23,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Время-1.png",
+        "Ассеты/Страницы/Время-2.png",
+        "Ассеты/Страницы/Время-3.png",
+        "Ассеты/Страницы/Время-4.png",
+        "Ассеты/Страницы/Время.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Голова1 1-1.png",
+      "sha256": "90b85c5c1fab46a02449de127fd55afdaa64e87388f7396e3373835a8cb91f74",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Голова1 1-1.png",
+        "Ассеты/Страницы/Голова1 1-3.png",
+        "Ассеты/Страницы/Голова1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Голова1 1-2.png",
+      "sha256": "9ca09b52c22d54f751d9b20354eb66465ef8e706906aca13c9162323566bdcef",
+      "width": 171,
+      "height": 109,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Голова1 1-2.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Голова1 1-3.png",
+      "sha256": "90b85c5c1fab46a02449de127fd55afdaa64e87388f7396e3373835a8cb91f74",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Голова1 1-1.png",
+        "Ассеты/Страницы/Голова1 1-3.png",
+        "Ассеты/Страницы/Голова1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Голова1 1.png",
+      "sha256": "90b85c5c1fab46a02449de127fd55afdaa64e87388f7396e3373835a8cb91f74",
+      "width": 288,
+      "height": 184,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Голова1 1-1.png",
+        "Ассеты/Страницы/Голова1 1-3.png",
+        "Ассеты/Страницы/Голова1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/ДиалогОкно 1.png",
+      "sha256": "02b6a1135955271c20a8a58ab5096e3868d1a6742fa28457b200b623d5805563",
+      "width": 610,
+      "height": 513,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/ДиалогОкно 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Доска 1-1.png",
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "width": 564,
+      "height": 1135,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Доска 1-1.png",
+        "Ассеты/Страницы/Доска 1-2.png",
+        "Ассеты/Страницы/Доска 1-3.png",
+        "Ассеты/Страницы/Доска 1-4.png",
+        "Ассеты/Страницы/Доска 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Доска 1-2.png",
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "width": 564,
+      "height": 1135,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Доска 1-1.png",
+        "Ассеты/Страницы/Доска 1-2.png",
+        "Ассеты/Страницы/Доска 1-3.png",
+        "Ассеты/Страницы/Доска 1-4.png",
+        "Ассеты/Страницы/Доска 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Доска 1-3.png",
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "width": 564,
+      "height": 1135,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Доска 1-1.png",
+        "Ассеты/Страницы/Доска 1-2.png",
+        "Ассеты/Страницы/Доска 1-3.png",
+        "Ассеты/Страницы/Доска 1-4.png",
+        "Ассеты/Страницы/Доска 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Доска 1-4.png",
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "width": 564,
+      "height": 1135,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Доска 1-1.png",
+        "Ассеты/Страницы/Доска 1-2.png",
+        "Ассеты/Страницы/Доска 1-3.png",
+        "Ассеты/Страницы/Доска 1-4.png",
+        "Ассеты/Страницы/Доска 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Доска 1.png",
+      "sha256": "0ae4628a04dd14590906f98ab98caee7a561a4c68f88d9ff18911be0bd78ecd9",
+      "width": 564,
+      "height": 1135,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Доска 1-1.png",
+        "Ассеты/Страницы/Доска 1-2.png",
+        "Ассеты/Страницы/Доска 1-3.png",
+        "Ассеты/Страницы/Доска 1-4.png",
+        "Ассеты/Страницы/Доска 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ждёт 1-1.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ждёт 1-2.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ждёт 1-3.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ждёт 1-4.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ждёт 1.png",
+      "sha256": "3af91f246e252be987b0f60a4ce999ad4fa5bb7e2b6b93f5bd2aea533461acef",
+      "width": 248,
+      "height": 434,
+      "duplicate_count": 6,
+      "duplicate_group": [
+        "Ассеты/Джавы/Ждёт 1.png",
+        "Ассеты/Страницы/Ждёт 1-1.png",
+        "Ассеты/Страницы/Ждёт 1-2.png",
+        "Ассеты/Страницы/Ждёт 1-3.png",
+        "Ассеты/Страницы/Ждёт 1-4.png",
+        "Ассеты/Страницы/Ждёт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Звук-1.png",
+      "sha256": "2860ba287a87861f79377c9b190650589d0f6e435e23209cb8ce5eb6acc4bcab",
+      "width": 87,
+      "height": 83,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Звук-1.png",
+        "Ассеты/Страницы/Звук-2.png",
+        "Ассеты/Страницы/Звук-3.png",
+        "Ассеты/Страницы/Звук.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Звук-2.png",
+      "sha256": "2860ba287a87861f79377c9b190650589d0f6e435e23209cb8ce5eb6acc4bcab",
+      "width": 87,
+      "height": 83,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Звук-1.png",
+        "Ассеты/Страницы/Звук-2.png",
+        "Ассеты/Страницы/Звук-3.png",
+        "Ассеты/Страницы/Звук.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Звук-3.png",
+      "sha256": "2860ba287a87861f79377c9b190650589d0f6e435e23209cb8ce5eb6acc4bcab",
+      "width": 87,
+      "height": 83,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Звук-1.png",
+        "Ассеты/Страницы/Звук-2.png",
+        "Ассеты/Страницы/Звук-3.png",
+        "Ассеты/Страницы/Звук.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Звук.png",
+      "sha256": "2860ba287a87861f79377c9b190650589d0f6e435e23209cb8ce5eb6acc4bcab",
+      "width": 87,
+      "height": 83,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Звук-1.png",
+        "Ассеты/Страницы/Звук-2.png",
+        "Ассеты/Страницы/Звук-3.png",
+        "Ассеты/Страницы/Звук.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Кнопка 1-1.png",
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "width": 568,
+      "height": 146,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Кнопка 1-1.png",
+        "Ассеты/Страницы/Кнопка 1-2.png",
+        "Ассеты/Страницы/Кнопка 1-3.png",
+        "Ассеты/Страницы/Кнопка 1-4.png",
+        "Ассеты/Страницы/Кнопка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Кнопка 1-2.png",
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "width": 568,
+      "height": 146,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Кнопка 1-1.png",
+        "Ассеты/Страницы/Кнопка 1-2.png",
+        "Ассеты/Страницы/Кнопка 1-3.png",
+        "Ассеты/Страницы/Кнопка 1-4.png",
+        "Ассеты/Страницы/Кнопка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Кнопка 1-3.png",
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "width": 568,
+      "height": 146,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Кнопка 1-1.png",
+        "Ассеты/Страницы/Кнопка 1-2.png",
+        "Ассеты/Страницы/Кнопка 1-3.png",
+        "Ассеты/Страницы/Кнопка 1-4.png",
+        "Ассеты/Страницы/Кнопка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Кнопка 1-4.png",
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "width": 568,
+      "height": 146,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Кнопка 1-1.png",
+        "Ассеты/Страницы/Кнопка 1-2.png",
+        "Ассеты/Страницы/Кнопка 1-3.png",
+        "Ассеты/Страницы/Кнопка 1-4.png",
+        "Ассеты/Страницы/Кнопка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Кнопка 1.png",
+      "sha256": "a7d79dd370e250b657270d0d6bb013283bf834c032f3c0d3e631fbce05568e62",
+      "width": 568,
+      "height": 146,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Кнопка 1-1.png",
+        "Ассеты/Страницы/Кнопка 1-2.png",
+        "Ассеты/Страницы/Кнопка 1-3.png",
+        "Ассеты/Страницы/Кнопка 1-4.png",
+        "Ассеты/Страницы/Кнопка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ноги1 1-1.png",
+      "sha256": "5bd78e914b37625d856a24dcdbdfa75722c172a14c7044684f5c5c35ed5a3963",
+      "width": 509,
+      "height": 463,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Ноги1 1-1.png",
+        "Ассеты/Страницы/Ноги1 1-3.png",
+        "Ассеты/Страницы/Ноги1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ноги1 1-2.png",
+      "sha256": "730aa9f9d08139b72ca53263290f25ad07b7a46b38971b12658fa8f2dba3b09a",
+      "width": 302,
+      "height": 275,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Ноги1 1-2.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ноги1 1-3.png",
+      "sha256": "5bd78e914b37625d856a24dcdbdfa75722c172a14c7044684f5c5c35ed5a3963",
+      "width": 509,
+      "height": 463,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Ноги1 1-1.png",
+        "Ассеты/Страницы/Ноги1 1-3.png",
+        "Ассеты/Страницы/Ноги1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Ноги1 1.png",
+      "sha256": "5bd78e914b37625d856a24dcdbdfa75722c172a14c7044684f5c5c35ed5a3963",
+      "width": 509,
+      "height": 463,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Ноги1 1-1.png",
+        "Ассеты/Страницы/Ноги1 1-3.png",
+        "Ассеты/Страницы/Ноги1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Окно выхода 1.png",
+      "sha256": "47cd3b97d37ea175115312e3df6fc26938ccf83c45a19e1d81f7d56bc6ebb5f9",
+      "width": 1888,
+      "height": 1153,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Окно выхода 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Окно успешной сборки 1.png",
+      "sha256": "479786235b586177be32f1ef5f4e7c7bc19518fd5625a3e183ad8ea518e06040",
+      "width": 1888,
+      "height": 1153,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Окно успешной сборки 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Основание 1.png",
+      "sha256": "e16cbf34bdda5970133e88da74c2d3e51345de5f89c634bdcee84bb1039365f8",
+      "width": 292,
+      "height": 450,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Основание 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Планшет 1.png",
+      "sha256": "5eaa2693a6243da46ea805a2fe0a2623b1e6838500ce4f066ac58080f20bbd77",
+      "width": 667,
+      "height": 845,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Планшет 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Пружина 1.png",
+      "sha256": "c5992e37f419c6e3c2df7de21947916dc624f4a5834896ca423684a867a4b629",
+      "width": 155,
+      "height": 186,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Пружина 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Создать 1-1.png",
+      "sha256": "4312316c1165f1cdcafebbd28ff17f0085ae325309d7d7c04ba80cc88b02b240",
+      "width": 582,
+      "height": 258,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Создать 1-1.png",
+        "Ассеты/Страницы/Создать 1-2.png",
+        "Ассеты/Страницы/Создать 1-3.png",
+        "Ассеты/Страницы/Создать 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Создать 1-2.png",
+      "sha256": "4312316c1165f1cdcafebbd28ff17f0085ae325309d7d7c04ba80cc88b02b240",
+      "width": 582,
+      "height": 258,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Создать 1-1.png",
+        "Ассеты/Страницы/Создать 1-2.png",
+        "Ассеты/Страницы/Создать 1-3.png",
+        "Ассеты/Страницы/Создать 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Создать 1-3.png",
+      "sha256": "4312316c1165f1cdcafebbd28ff17f0085ae325309d7d7c04ba80cc88b02b240",
+      "width": 582,
+      "height": 258,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Создать 1-1.png",
+        "Ассеты/Страницы/Создать 1-2.png",
+        "Ассеты/Страницы/Создать 1-3.png",
+        "Ассеты/Страницы/Создать 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Создать 1.png",
+      "sha256": "4312316c1165f1cdcafebbd28ff17f0085ae325309d7d7c04ba80cc88b02b240",
+      "width": 582,
+      "height": 258,
+      "duplicate_count": 4,
+      "duplicate_group": [
+        "Ассеты/Страницы/Создать 1-1.png",
+        "Ассеты/Страницы/Создать 1-2.png",
+        "Ассеты/Страницы/Создать 1-3.png",
+        "Ассеты/Страницы/Создать 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "width": 346,
+      "height": 161,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "width": 346,
+      "height": 161,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "width": 346,
+      "height": 161,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "width": 346,
+      "height": 161,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаБашка 1.png",
+      "sha256": "f9626ec4cc6d8ae36b1edad622b9a82dc78ee230268e20ab3746a9f2268fddab",
+      "width": 346,
+      "height": 161,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаБашка 1-1.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-2.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-3.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1-4.png",
+        "Ассеты/Страницы/СтрелочкаБашка 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "width": 344,
+      "height": 160,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "width": 344,
+      "height": 160,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "width": 344,
+      "height": 160,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "width": 344,
+      "height": 160,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаНоги 1.png",
+      "sha256": "737ecef0be21e61f4b93bb71a761f7744ee581d3f47a1ebb3358d8622bc47c3f",
+      "width": 344,
+      "height": 160,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаНоги 1-1.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-2.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-3.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1-4.png",
+        "Ассеты/Страницы/СтрелочкаНоги 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "width": 351,
+      "height": 163,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "width": 351,
+      "height": 163,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "width": 351,
+      "height": 163,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "width": 351,
+      "height": 163,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/СтрелочкаТуловище 1.png",
+      "sha256": "999170d1e1206832f6d345701d70f52a239f2244b5da9a3826f56a4af47ebe23",
+      "width": 351,
+      "height": 163,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/СтрелочкаТуловище 1-1.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-2.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-3.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1-4.png",
+        "Ассеты/Страницы/СтрелочкаТуловище 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Счётчик ботов 1-1.png",
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "width": 99,
+      "height": 120,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Счётчик ботов 1-1.png",
+        "Ассеты/Страницы/Счётчик ботов 1-2.png",
+        "Ассеты/Страницы/Счётчик ботов 1-3.png",
+        "Ассеты/Страницы/Счётчик ботов 1-4.png",
+        "Ассеты/Страницы/Счётчик ботов 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Счётчик ботов 1-2.png",
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "width": 99,
+      "height": 120,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Счётчик ботов 1-1.png",
+        "Ассеты/Страницы/Счётчик ботов 1-2.png",
+        "Ассеты/Страницы/Счётчик ботов 1-3.png",
+        "Ассеты/Страницы/Счётчик ботов 1-4.png",
+        "Ассеты/Страницы/Счётчик ботов 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Счётчик ботов 1-3.png",
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "width": 99,
+      "height": 120,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Счётчик ботов 1-1.png",
+        "Ассеты/Страницы/Счётчик ботов 1-2.png",
+        "Ассеты/Страницы/Счётчик ботов 1-3.png",
+        "Ассеты/Страницы/Счётчик ботов 1-4.png",
+        "Ассеты/Страницы/Счётчик ботов 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Счётчик ботов 1-4.png",
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "width": 99,
+      "height": 120,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Счётчик ботов 1-1.png",
+        "Ассеты/Страницы/Счётчик ботов 1-2.png",
+        "Ассеты/Страницы/Счётчик ботов 1-3.png",
+        "Ассеты/Страницы/Счётчик ботов 1-4.png",
+        "Ассеты/Страницы/Счётчик ботов 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Счётчик ботов 1.png",
+      "sha256": "ffd435f7a66830134e94b27b171e50aa2f4f062e24dddacf9e33887533203189",
+      "width": 99,
+      "height": 120,
+      "duplicate_count": 5,
+      "duplicate_group": [
+        "Ассеты/Страницы/Счётчик ботов 1-1.png",
+        "Ассеты/Страницы/Счётчик ботов 1-2.png",
+        "Ассеты/Страницы/Счётчик ботов 1-3.png",
+        "Ассеты/Страницы/Счётчик ботов 1-4.png",
+        "Ассеты/Страницы/Счётчик ботов 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Туловище1 1-1.png",
+      "sha256": "38e6af0cb2563b6a282f21045e1d353c3a855a18391b4bd721adba2b2de1a5f7",
+      "width": 319,
+      "height": 331,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Туловище1 1-1.png",
+        "Ассеты/Страницы/Туловище1 1-3.png",
+        "Ассеты/Страницы/Туловище1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Туловище1 1-2.png",
+      "sha256": "922cb2b66df1f0ea1f5614675d290c0b938f926c62619dd5689efc893efe62ce",
+      "width": 189,
+      "height": 197,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Страницы/Туловище1 1-2.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Туловище1 1-3.png",
+      "sha256": "38e6af0cb2563b6a282f21045e1d353c3a855a18391b4bd721adba2b2de1a5f7",
+      "width": 319,
+      "height": 331,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Туловище1 1-1.png",
+        "Ассеты/Страницы/Туловище1 1-3.png",
+        "Ассеты/Страницы/Туловище1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Страницы/Туловище1 1.png",
+      "sha256": "38e6af0cb2563b6a282f21045e1d353c3a855a18391b4bd721adba2b2de1a5f7",
+      "width": 319,
+      "height": 331,
+      "duplicate_count": 3,
+      "duplicate_group": [
+        "Ассеты/Страницы/Туловище1 1-1.png",
+        "Ассеты/Страницы/Туловище1 1-3.png",
+        "Ассеты/Страницы/Туловище1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Body1 1.png",
+      "sha256": "6909bb5d27b1a3d5223eec5f1235420a2f7515d3bba75307029e584c414ce5a3",
+      "width": 319,
+      "height": 319,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Body1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Body3 1.png",
+      "sha256": "c706e2e17d177557038dff07acc3b04da843a24a91c74320129f602f85f5a854",
+      "width": 319,
+      "height": 305,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Body3 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Body4 1.png",
+      "sha256": "43665f0a393c289d30b8c8997a481cb93317206a2a622337a21d2fd3d8f0e0a2",
+      "width": 319,
+      "height": 291,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Body4 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Body5 1.png",
+      "sha256": "6673ba52b5b337bad1f4197a6c99a2b42ccec85262ae2c638e793c3994aa4269",
+      "width": 319,
+      "height": 294,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Body5 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Body6 1.png",
+      "sha256": "f2e6332130b8e81fd82290f612bac441fa23a83272dae184172b28027ba3b71e",
+      "width": 319,
+      "height": 319,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Body6 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Тела/Туловище1 1.png",
+      "sha256": "3b0671fab645390c35d0c0ecac5e37eac2f90d8547d311c8f766983921cf6a83",
+      "width": 319,
+      "height": 331,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Тела/Туловище1 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Фоны/ФонКрафт 1.png",
+      "sha256": "19d3a2b6c4f4e5d44e21ad52deab8f52045c6f42f16890de20851a4341a92453",
+      "width": 3168,
+      "height": 1344,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Фоны/ФонКрафт 1.png"
+      ]
+    },
+    {
+      "source": "Ассеты/Фоны/ФонФин 1.png",
+      "sha256": "f5543037f114ecbdc996b69b2fc484f9d9807eda708781293c758a136f2e3247",
+      "width": 2752,
+      "height": 1536,
+      "duplicate_count": 1,
+      "duplicate_group": [
+        "Ассеты/Фоны/ФонФин 1.png"
+      ]
+    }
+  ]
+}

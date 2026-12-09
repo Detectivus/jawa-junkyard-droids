@@ -1,0 +1,54 @@
+:root {
+  color-scheme: dark;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #100d0a;
+  color: #f3e2c9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  width: 100%;
+  min-width: 320px;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: radial-gradient(ellipse at center, rgba(128,79,43,.22), transparent 65%), #100d0a;
+}
+
+.game-shell {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: hidden;
+  background: #100d0a;
+}
+
+/* Игровая сцена перестроена под широкоформатный холст 16:9. */
+#game-canvas {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  max-width: none;
+  max-height: none;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  box-shadow: none;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  #game-canvas {
+    width: 100vw;
+    height: calc(100vw * 9 / 16);
+  }
+}

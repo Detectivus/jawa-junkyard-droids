@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: jawa-junkyard-droids
+    ports:
+      # Порт задаётся переменной PORT (например, в файле .env рядом с этим файлом), по умолчанию 8080
+      - "${PORT:-8080}:80"
+    restart: unless-stopped

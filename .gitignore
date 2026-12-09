@@ -1,0 +1,17 @@
+# Зависимости и сборка
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Локальные настройки (порт и т.п. на конкретной машине)
+.env
+
+# IDE и система
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+npm-debug.log*
