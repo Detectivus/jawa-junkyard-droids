@@ -290,7 +290,7 @@ export class CanvasRenderer {
         this.text("Начать игру", standCenterX+100, 544, 49, "#f4c51c", "center", 800);
         this.addHit("start", 570, 455, 710, 180);
         this.image("metalButton", 790, 665, 490, 115);
-        this.text("Обучение", 1035, 722, 37, "#fff", "center", 700);
+        this.text("Правила", 1035, 722, 37, "#fff", "center", 700);
         this.addHit("tutorial", 790, 665, 490, 115);
         this.image(state.soundEnabled ? "soundOn" : "soundOff", 1901, 35, 92, 88);
         this.addHit("sound", 1886, 20, 130, 115);
@@ -302,7 +302,7 @@ export class CanvasRenderer {
         this.background("menuBg");
         this.ctx.fillStyle = "rgba(18,12,7,.78)";
         this.ctx.fillRect(0, 0, W, H);
-        const titles = ["ОБУЧЕНИЕ", "ШАГ 1 — ЗАПОМНИ", "ШАГ 2 — СОБЕРИ", "ГОТОВО К ИГРЕ"];
+        const titles = ["ПРАВИЛА", "ШАГ 1 — ЗАПОМНИ", "ШАГ 2 — СОБЕРИ", "ГОТОВО К ИГРЕ"];
         const paragraphs = [
             ["Добро пожаловать на свалку дроидов!", "В этом коротком обучении разберём основные правила."],
             ["Перед сборкой появится голограмма дроида.", "Запомни его голову, корпус и ноги — показ длится 3 секунды."],
